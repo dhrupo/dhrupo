@@ -6,7 +6,7 @@
 
 ### Hey, I'm Dhrupo 👋
 
-Senior Software Engineer at [**WPManageNinja**](https://github.com/WPManageNinja) — building WordPress products that power **300K+ websites**. I work across the full stack: from Gutenberg blocks in React to REST APIs in PHP, Vue dashboards, and everything in between.
+Senior Software Engineer at [**WPManageNinja**](https://github.com/WPManageNinja) — building WordPress products that power **700K+ websites**. I work across the full stack: from Gutenberg blocks in React to REST APIs in PHP, Vue dashboards, and everything in between.
 
 Currently building **[Fluent Forms](https://github.com/fluentform/fluentform)** and **Fluent Player** — media and form solutions for WordPress.
 

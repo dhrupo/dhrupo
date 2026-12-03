@@ -67,3 +67,7 @@ Currently building **[Fluent Forms](https://github.com/fluentform/fluentform)** 
 <div align="center">
   <img src="https://komarev.com/ghpvc/?username=dhrupo&color=3B82F6&style=flat-square&label=Profile+Views" />
 </div>
+
+<div align="center">
+  <img width="1080" height="1920" alt="git-wrapped-dhrupo-2026-headline-story" src="https://github.com/user-attachments/assets/6c3563c5-d7e1-4b45-8cd7-eefaa2e08f5c" />
+</div>
